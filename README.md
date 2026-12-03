@@ -57,6 +57,14 @@ scripts/hw-browser.sh close-all
 - 登录态是 session cookie，浏览器关闭即失效；定时任务遇到登录页会停下等用户手动登录，不会代填凭据。
 - 本项目与华为云官方无关，接口和页面随时可能变化，以实际页面为准。
 
+## 使用条款
+
+本仓库为只读发布，仅用于阅读与自行取用：
+
+- 任何人可以自由查看、clone、按 MIT 协议使用；
+- 不接受 PR，也没有写权限（GitHub 公共仓库默认只有所有者可推送，本仓库已关闭 Issues 与 Wiki）；
+- 如需改动，请自行 Fork 后维护自己的版本。
+
 ## License
 
 MIT，见 [LICENSE](LICENSE)。原始版本版权归 [shiyu0806](https://github.com/shiyu0806) 所有。
