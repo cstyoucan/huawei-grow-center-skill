@@ -1,0 +1,5 @@
+name: huawei-grow-center
+description: 完成华为云开发者成长中心的每日、每周、每月任务并领取积分。当用户要求"领华为云积分""做成长中心任务""华为云签到"时使用。包含登录态处理、各任务的计分触发点、积分账本核对与失败排查。
+version: 1.1.0
+license: MIT
+homepage: https://github.com/shiyu0806/huawei-grow-center-skill
